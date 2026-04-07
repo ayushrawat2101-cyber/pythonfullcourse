@@ -1,0 +1,6 @@
+a = int ( input (  "enterthe value of a "))
+b = int ( input( " enter the value of b "))
+print( " the value a is  ",a )
+print("the value of b is ",b)
+print("the sum of two number is ", a+b )
+print("the average of two number is ",(a+b)/2)

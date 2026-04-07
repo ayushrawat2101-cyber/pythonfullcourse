@@ -1,0 +1,5 @@
+a = float(input("enter the value of a "))
+b = float(input("enter the value of b "))
+print ( " the value of a is ",a )
+print( " the value of b is ", b)
+print(" the sum of two numbers is a+b ",a+b)

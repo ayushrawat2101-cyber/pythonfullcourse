@@ -1,0 +1,20 @@
+friends = [ "apple", 5 , 3.05,'rohan',]
+print(friends)
+print(friends[0])
+friends[0]="graphes"#list are mutable unlike an string 
+print(friends)
+print(friends[1:4])
+print(friends[1:])
+print(friends[:3])
+friends.append("harry")
+li=[1,8,2,3,9]
+li.sort()
+print(li)
+li.reverse()
+print(li)
+li.insert(2,89)
+print(li)
+li.pop(2)
+print(li)
+li.remove(1)
+print(li)
